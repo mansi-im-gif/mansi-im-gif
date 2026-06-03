@@ -1,7 +1,7 @@
 <div align="center">
 
-# [span_0](start_span)[span_1](start_span)Hi there, I'm Mansi Mann Priya 👋[span_0](end_span)[span_1](end_span)
-### [span_2](start_span)[span_3](start_span)🚀 Data Scientist & Data Analyst[span_2](end_span)[span_3](end_span)
+# Hi there, I'm Mansi Mann Priya 👋
+### 🚀 Data Scientist & Data Analyst
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mansi-mann-priya-98527b357)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mansi-im-gif)
@@ -12,7 +12,7 @@
 ---
 
 <p align="center">
-  [span_4](start_span)[span_5](start_span)Results-driven professional with hands-on experience in machine learning, statistical modeling, and Python-based data pipelines[span_4](end_span)[span_5](end_span). [span_6](start_span)[span_7](start_span)Proven ability to clean, analyze, and visualize complex datasets to deliver actionable business insights and drive data-informed decisions[span_6](end_span)[span_7](end_span).
+  Results-driven professional with hands-on experience in machine learning, statistical modeling, and Python-based data pipelines.Proven ability to clean, analyze, and visualize complex datasets to deliver actionable business insights and drive data-informed decisions.
 </p>
 
 </div>
@@ -60,38 +60,38 @@
 ## 📊 Featured Projects
 
 ### 📈 Intelligent Demand Anomaly Detection System (Supply Chain)
-* **[span_8](start_span)Objective:** Built an AI-driven anomaly detection system to identify abnormal demand patterns in large-scale supply chain time-series data[span_8](end_span).
-* **[span_9](start_span)[span_10](start_span)Tech Stack:** `Python` `Isolation Forest` `Statsmodels` `Pandas` `Matplotlib` `Seaborn`[span_9](end_span)[span_10](end_span).
-* **[span_11](start_span)[span_12](start_span)Impact:** Applied unsupervised machine learning to detect anomalies without labeled data, reducing potential overstock events by **~25%**[span_11](end_span)[span_12](end_span).
+* **Objective:** Built an AI-driven anomaly detection system to identify abnormal demand patterns in large-scale supply chain time-series data.
+* **Tech Stack:** `Python` `Isolation Forest` `Statsmodels` `Pandas` `Matplotlib` `Seaborn`.
+* **Impact:** Applied unsupervised machine learning to detect anomalies without labeled data, reducing potential overstock events by **~25%**.
 
 ### 🛍️ Dynamic Pricing Strategies for Retail
-* **[span_13](start_span)Objective:** Developed an end-to-end dynamic pricing model to optimize product pricing based on demand, seasonality, and promotions[span_13](end_span).
-* **[span_14](start_span)[span_15](start_span)Tech Stack:** `Python` `Random Forest` `Gradient Boosting` `GridSearchCV` `Scikit-learn`[span_14](end_span)[span_15](end_span).
-* **[span_16](start_span)Impact:** Analyzed **50,000+ records** via EDA and trained multiple regression models, improving revenue potential by **~18%**[span_16](end_span).
+* **Objective:** Developed an end-to-end dynamic pricing model to optimize product pricing based on demand, seasonality, and promotions.
+* **Tech Stack:** `Python` `Random Forest` `Gradient Boosting` `GridSearchCV` `Scikit-learn`).
+* **Impact:** Analyzed **50,000+ records** via EDA and trained multiple regression models, improving revenue potential by **~18%**.
 
 ### 👥 Customer Retention & Lifetime Value (CLV) Analysis
-* **[span_17](start_span)[span_18](start_span)Objective:** Tracked customer retention over time and calculated Customer Lifetime Value using statistical modeling[span_17](end_span)[span_18](end_span).
-* **[span_19](start_span)[span_20](start_span)Tech Stack:** `SQL` `Python` `Tableau` `Power BI`[span_19](end_span)[span_20](end_span).
-* **[span_21](start_span)[span_22](start_span)Impact:** Extracted and transformed transactional data to build cohort matrices, reducing dashboard insight delivery time by **30%**[span_21](end_span)[span_22](end_span).
+* **Objective:** Tracked customer retention over time and calculated Customer Lifetime Value using statistical modeling.
+* **Tech Stack:** `SQL` `Python` `Tableau` `Power BI`.
+* **Impact:** Extracted and transformed transactional data to build cohort matrices, reducing dashboard insight delivery time by **30%**.
 
 ### 📉 Customer Churn Prediction & Retention Analysis
-* **[span_23](start_span)Objective:** Built a predictive churn model to identify high-risk customers and support corporate retention strategies[span_23](end_span).
-* **[span_24](start_span)Tech Stack:** `Python` `XGBoost` `Logistic Regression` `Power BI` `Funnel Analysis`[span_24](end_span).
-* **[span_25](start_span)[span_26](start_span)Impact:** Achieved **87% accuracy** in forecasting churn and built interactive dashboards that cut reporting cycles by **25%**[span_25](end_span)[span_26](end_span).
+* **Objective:** Built a predictive churn model to identify high-risk customers and support corporate retention strategies.
+* **Tech Stack:** `Python` `XGBoost` `Logistic Regression` `Power BI` `Funnel Analysis`.
+* **Impact:** Achieved **87% accuracy** in forecasting churn and built interactive dashboards that cut reporting cycles by **25%**.
 
 ---
 
 ## 🎓 Education & Credentials
 
 #### 🏫 Academic Background
-* **Master of Science (M.Sc.) – Botany** | [span_27](start_span)[span_28](start_span)St. Xavier's College, Ranchi[span_27](end_span)[span_28](end_span)
-* **Bachelor of Science (B.Sc.) – Botany** | [span_29](start_span)[span_30](start_span)St. Xavier's College, Ranchi[span_29](end_span)[span_30](end_span)
+* **Master of Science (M.Sc.) – Botany** | St. Xavier's College, Ranchi
+* **Bachelor of Science (B.Sc.) – Botany** | St. Xavier's College, Ranchi
 
 #### 📜 Professional Certifications
-* **[span_31](start_span)[span_32](start_span)Data Science and Analysis with Python** – *The Skillians (2026)*[span_31](end_span)[span_32](end_span)
-* **[span_33](start_span)Data Analysis with Python** – *Kaggle.com (2025)*[span_33](end_span)
-* **[span_34](start_span)Google Data Analytics Professional Certificate**[span_34](end_span)
-* **[span_35](start_span)IBM Data Science Professional Certificate**[span_35](end_span)
+* **Data Science and Analysis with Python** – *The Skillians (2026)*
+* **Data Analysis with Python** – *Kaggle.com (2025)*
+* **Google Data Analytics Professional Certificate**
+* **IBM Data Science Professional Certificate**
 
 ---
 
@@ -105,6 +105,6 @@
 
 ---
 
-[span_36](start_span)[span_37](start_span)🌱 **Fun Fact:** My background in Botany gives me a unique lens for Data Science[span_36](end_span)[span_37](end_span). Just like analyzing complex ecosystem patterns, I approach enterprise data pipelines as living, evolving structures that require deep observation and analytical rigor!
+🌱 **Fun Fact:** My background in Botany gives me a unique lens for Data Science. Just like analyzing complex ecosystem patterns, I approach enterprise data pipelines as living, evolving structures that require deep observation and analytical rigor!
 
 </div>
